@@ -8,6 +8,7 @@ backend/.env
 backend/.env.local
 backend/.env.production
 backend/.env.development
+backend/package-lock.json
 
 # Logs
 backend/npm-debug.log*
