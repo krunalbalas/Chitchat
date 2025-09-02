@@ -1,0 +1,74 @@
+# ================================
+# Node / Backend
+# ================================
+backend/node_modules
+backend/dist
+backend/build
+backend/.env
+backend/.env.local
+backend/.env.production
+backend/.env.development
+
+# Logs
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+backend/pnpm-debug.log*
+
+# Coverage
+backend/coverage
+backend/.nyc_output
+
+# ================================
+# Frontend (React / Next.js)
+# ================================
+frontend/node_modules
+frontend/.next
+frontend/out
+frontend/build
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+frontend/.env.development
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Coverage
+frontend/coverage
+
+# ================================
+# Global ignores
+# ================================
+node_modules
+dist
+build
+.env
+.env.local
+.env.development
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+
+# ================================
+# Optional (if using Docker)
+# ================================
+docker-data/
+*.pid
+
+# ================================
+# Optional (if using Redis/Postgres locally)
+# ================================
+*.rdb
+*.sqlite
+pgdata/
