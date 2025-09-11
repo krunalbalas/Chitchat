@@ -1,5 +1,5 @@
 import * as yup from 'yup';
-import { createValidationMiddleware } from '../utils/validation.js';
+import { createValidationMiddleware } from '../../utils/validation.js';
 
 
 // Login validation schema

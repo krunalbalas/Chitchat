@@ -1,7 +1,7 @@
 import express from 'express';
 import dotenv from 'dotenv';
 import routes from './src/routes/routes.js';
-import { notFound, errorHandler } from './src/middleware/errorHandler.js';
+import { notFound, errorHandler } from './src/middleware/error/errorHandler.js';
 import { initializeCollections } from './src/setup/createCollection.js';
 
 dotenv.config();

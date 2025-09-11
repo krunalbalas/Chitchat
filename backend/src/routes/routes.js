@@ -1,5 +1,6 @@
 import express from 'express';
 import authRoutes from './authRoutes.js';
+import userRoutes from './userRoutes.js';
 
 const router = express.Router();
 
@@ -21,6 +22,7 @@ router.get('/', (req, res) => {
 
 // Mount route modules
 router.use('/auth', authRoutes);
+router.use('/user', userRoutes);
 
 // Future routes can be added here:
 // router.use('/users', userRoutes);

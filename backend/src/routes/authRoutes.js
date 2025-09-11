@@ -1,6 +1,6 @@
 import express from "express";
 import { register, login } from "../controllers/authController.js";
-import { validateSignup, validateLogin } from "../middleware/authMiddleware.js";
+import { validateSignup, validateLogin } from "../middleware/auth/authMiddleware.js";
 
 const router = express.Router();
 
